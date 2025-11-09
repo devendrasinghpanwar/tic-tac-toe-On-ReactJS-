@@ -1,0 +1,8 @@
+.board-row{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.board{
+    margin: 10px;
+}
